@@ -2,17 +2,16 @@
 # Hi, I'm Anbarasu 👋
 
 💻 Java Developer  
-🌐 Frontend Learner  
+🌐 Backend Developer
 📍 Chennai  
 
 ## Skills
 - Java
 - SQL
-- HTML
-- CSS
-- JavaScript
+- Hibernate
+- SpringBoot
+- Java Script
 
 ## Currently Learning
 - DSA
-- Frontend Development
-- Backend in Java
+- Docker
